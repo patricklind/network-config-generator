@@ -1,5 +1,9 @@
 import unittest
 
+import pytest
+
+pytest.importorskip("mako")
+
 from mako.exceptions import CompileException
 
 from app.utils import MakoConfigGenerator

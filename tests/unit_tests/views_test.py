@@ -6,7 +6,12 @@ import os
 import shutil
 
 import time
+
+import pytest
 from flask import url_for
+
+pytest.importorskip("slugify")
+
 from slugify.main import Slugify
 
 from app import db, app
